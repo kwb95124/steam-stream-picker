@@ -56,8 +56,20 @@ New releases draw bigger crowds: the median recent game peaks at 24,326 players 
 **Sub-question 3 (Watchability) and the recommendation**
 
 ```
-PASTE THE OUTPUT OF THE "make_shortlist" CELL (Step 6) AND THE STEP 7 CELL HERE
-AFTER YOU RUN THE NOTEBOOK IN COLAB.
+vibe
+exciting    3
+story       2
+Name: count, dtype: int64
+Monster Hunter Wilds (2025): 703,236 peak players, vibe: story
+Split Fiction (2025): 201,694 peak players, vibe: exciting
+Grand Theft Auto V Enhanced (2025): 127,949 peak players, vibe: exciting
+R.E.P.O. (2025): 127,336 peak players, vibe: exciting
+Kingdom Come: Deliverance II (2025): 77,751 peak players, vibe: story
+
+Games for your stream (vibe wanted: exciting):
+- Split Fiction (2025): 201,694 peak players, vibe: exciting
+- Grand Theft Auto V Enhanced (2025): 127,949 peak players, vibe: exciting
+- R.E.P.O. (2025): 127,336 peak players, vibe: exciting
 ```
 
 ## AI Use Disclosure
