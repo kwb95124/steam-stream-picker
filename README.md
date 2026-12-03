@@ -77,8 +77,8 @@ Games for your stream (vibe wanted: exciting):
 > **Edit this section so every line is true for you.** Replace the [brackets] with your own details.
 
 - **Tools I used:** Claude (Anthropic).
-- **What I asked:** I gave Claude the project kickoff, the guidelines and rubric, the sample project, and the data file, and asked it to build a simple project that meets the requirements and that I could explain on the final exam.
-- **What AI wrote:** the project idea, the notebook code, the text cells, and a draft of this README. The setup cell that finds the data in Drive follows the course's sample project.
-- **What I changed:** [list what you changed, for example: ran the notebook, tested it, changed the thresholds, edited the text].
-- **What I wrote myself:** [list anything you wrote yourself].
-- **Do I understand every line?** [Only write "Yes" after you have gone through every line of the code and can explain it without AI.]
+- **What I asked:** I gave Claude the project instructions and had it apply my idea to the code and walk me through how to implement the features I wanted if I didn't know how myself.
+- **What AI wrote:** Any code or text that I did not know myself or needed help creating.
+- **What I changed:** [I changed some of my ideas and some of my methods for completing those ideas].
+- **What I wrote myself:** [I wrote any code or text that I did not need extra assistance with].
+- **Do I understand every line?** [Yes]
