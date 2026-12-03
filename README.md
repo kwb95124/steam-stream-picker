@@ -16,7 +16,7 @@ The app uses `steam_games.csv` (the 1,000 Steam games with the most reviews) and
 |---|---|---|
 | 1 | **Crowds:** which games have many players online at once? | How many games have 10,000+ players online at once, and the 5 biggest crowds. (`find_crowds`) |
 | 2 | **Freshness:** which of those crowded games are recent? | How many were released in 2022 or later, and whether recent games or older games draw bigger crowds. (`find_fresh`) |
-| 3 | **Watchability** *(my own idea)*: is each top game exciting, relaxing, or story-driven to watch? | A shortlist of the 5 recent games with the biggest crowds, each labeled by Gemini. (`make_shortlist`) |
+| 3 | **Watchability** *(Original Idea)*: is each top game exciting, relaxing, or story-driven to watch? | A shortlist of the 5 recent games with the biggest crowds, each labeled by Gemini. (`make_shortlist`) |
 
 The app uses a class, `StreamPick`, for each shortlisted game. The streamer picks the vibe they want (`WANTED`), and the app lists the shortlisted games that match.
 
@@ -73,8 +73,6 @@ Games for your stream (vibe wanted: exciting):
 ```
 
 ## AI Use Disclosure
-
-> **Edit this section so every line is true for you.** Replace the [brackets] with your own details.
 
 - **Tools I used:** Claude (Anthropic).
 - **What I asked:** I gave Claude the project instructions and had it apply my idea to the code and walk me through how to implement the features I wanted if I didn't know how myself.
